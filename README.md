@@ -10,7 +10,7 @@ I'm a Business Analytics student at the University of Arizona. My work takes ope
 
 [Tableau Public](https://public.tableau.com/app/profile/jake.stafford/vizzes) · [LinkedIn](https://www.linkedin.com/in/jacob-stafford-358382300/)
 
-## Experience
+### Experience
 
 - **Sales Development Representative Intern, Oracle NetSuite** (Summer 2026): Over a 12-week internship I made more than 100 outbound cold calls a day and logged over 4,000 activities. I set the internship-wide record for outbound calls in a single week (321), which earned Oracle's "Golden Phone" award for call volume and work ethic. I converted 8 set meetings into 6 sales-qualified leads, a 75% conversion rate, and hit 100% of my SQL quota. One of those leads became an active $40K opportunity that is still moving through the deal cycle, which put me at 100% of my opportunity quota as well. Throughout, I paired high-volume outreach with consultative discovery to turn cold prospecting into qualified pipeline.
 - **Sales and Technology Consulting Intern, Intellinum:** (Summer 2024): I supported consulting field sales professionals with client research, meeting preparation, and presentation and proposal development. The role built my business acumen in business consulting, software sales and GenAI technology enablement.
