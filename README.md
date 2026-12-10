@@ -1,45 +1,101 @@
-# bnan430-portfolio
-bnan430 
+![Jake Stafford, business analytics portfolio](assets/banner.png)
 
-BNAN430 - E-Commerce Profitability Analysis - basic profitability set of dashboards and explain your design - https://public.tableau.com/views/tableauflex3/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link - if I were doing this again, I would have gotten a head start earlier - this assignment was amazing, but it took me a while because I waited until the day before to do it! 
+# Jake Stafford
 
+## About Me
 
-BNAN430 - Account Profitability and Service Tiers - set of charts that show which tiers are most efficient to serve, backed by a cost-to-serve ratio and written justification - https://public.tableau.com/views/bnanflex4jakestafford/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link - if I were doing this again, I would have checked the numbers better before deciding on the graph. I got caught up in building the wrong graph and it took me quite a while to rebuild from that. 
+**Aiming for:** business analyst and analytics consulting roles
 
+I'm a Business Analytics student at the University of Arizona. My work takes operational data, such as orders, accounts and card records, and gets it down to a single decision: what to fund, cap or replace, and what it costs. I build in Tableau, Excel, Power BI and Adobe Express, and I also work in SQL and Python.
 
-BNAN430 - PowerBI Certificate - https://public.tableau.com/app/profile/jake.stafford/viz/powerbicertificatew/PowerBIStory
+[Tableau Public](https://public.tableau.com/app/profile/jake.stafford/vizzes) · [LinkedIn](https://www.linkedin.com/in/jacob-stafford-358382300/)
 
-BNAN430 - DAX in PowerBI Certificate - https://public.tableau.com/views/powerbicertificatew/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+## Experience
 
-BNAN430 - Data Visualization in PowerBI Certificate - (https://public.tableau.com/app/profile/jake.stafford/viz/powerbicertificatew/PowerBIStory?publish=yes) - Sarah,
-In the DAX in PowerBI Course, I built the Model view relationships by hand. I dragged FctTripsColumn1 to DimRideType.ride_type_id, but I also saw PowerBI auto-detect relationships when the schema was clean. That contrast is one of the reasons why I would trust automation versus when I check it myself for Southwest's recurring data (daily flight loads, on-time performance). I would let PowerBI build and veryfiy relationships rather than hand-coding the joins in Excel. This is because the model stays live as new data lands. Seperately, in the Data Visualization courtse I used conditional formating on a sales-by-product bar chart, writing a rule that turns any bar below a threshold dark red automatically. That is the capability that matters the most for Anita. Instead of her scanning a static report for underperforming routes or productsm the visual fkags them itself every time it refreshes. 
+- **Sales Development Representative Intern, Oracle NetSuite** (Summer 2026): cold-called prospects through a 10-week internship in Austin, hit quota, logged more than 4,400 CRM activities and won the "golden phone" award for the most calls in a week (321).
+- **Sales and Technology Consulting Intern, Intellinum:** supported sales and technology consulting work.
 
-My division of labor: I would use Excel for any one-off calculations where nobody needs to touch the file again. I would use Tableau when the deliverable is a polished anr presentation ready story for an audience outside the data team.  I would use PowerBI when the data refreshes regularly and more than one person needs to interact with it live (filtering, drilling down, weekly checks). 
+## Featured Work
 
-My gap: I have only built these reports in DataCamp. I have never publishjed a report to the PowerBI service or kept one running against live company data that other people depend on. That is the next thing that I need hands-on repetition on before I'd call myself ready to own a report at Southwest.
+### Put Tables on the margin-recovery plan: it lost $16,937, five times the next worst
 
+**Client:** Southwest Office Solutions · **For:** VP of Merchandising · **Decision:** which one subcategory gets this year's margin-recovery plan
 
-BNAN430 - Advancing in Excel and Tableau - Pt. 3 - https://public.tableau.com/views/beardownbank-flexassignment/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link - If I did it again, I would add a filter for card type instead of showing the full breakdown in a single static chart.
+**Recommendation:** Fund the plan for Tables. From 2022 to 2025 it lost $16,937 on $200,237 of revenue, against $3,314 for Bookcases and $1,240 for Supplies, the only other subcategories below zero.
 
-BNAN430 - Advancing in Excel and Tableau - Pt. 4 - https://public.tableau.com/views/bnan225flex/ExploratoryDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link - If I did it again, I would not wait until the day that it is due! I would be much more proactive and get ahead on the assignment, rather than try and cram it all in. 
+**Built with:** Tableau (relationships, calculated fields, navigation buttons, show/hide information panel), Excel (XLOOKUP, PivotTables)
 
+[![Profit by subcategory, 2022 to 2025, with Tables highlighted at a $16,937 loss](assets/southwest-tables.png)](https://public.tableau.com/app/profile/jake.stafford/viz/tableauflex3/ExploratoryDash)
 
-BNAN 430 - Data Storytelling with Adobe Express - https://express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:151ca242-761d-56c0-8312-220b676fe01e?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/jake.stafford/viz/tableauflex3/ExploratoryDash)
 
-Client: Southwest Office Solutions - Prepared for: Marcus Reyes, VP of Sales 
+### Cap discounts at 20%: every deeper discount level lost money, $135,111 in all
 
-Decision: Which one change to make to the account service policy 
+**Client:** Southwest Office Solutions · **For:** VP of Sales · **Decision:** which one account-policy change to fund for FY2026
 
-Recommendation: Lower cost of serving Inside Sales accounts below $353 per account. After service costs, the tier lost $16,822 from 2022 to 2025. 
+**Recommendation:** Change the discount policy before the tiers or the cost to serve. The 1,391 order lines sold above a 20% discount lost $135,111 from 2022 to 2025, while the 8,515 lines at 20% or less earned $417,596.
 
-Design Choices: I chose a diverging bar chart of net contribution by service tier over a revenue-by-tier view. On revenue, Inside Sales looks like the healthiest tier at $1.22M. The loss only appears once cost to serve is subtracted, and cost to serve is the lever Marcus controls through policy. I removed the top-and-bottom-10 accounts chart from my earlier dashboard. That kept customer names off the page and kept Marcus focused on one tier and one decision rather than individual accounts. 
+**Built with:** Tableau (relationships, Top N and context filters, dashboard filter actions, navigation buttons), Excel (PivotTables)
 
-Data Note: Account-level analysis covers 9,894 of 9,906 order records; 12 records have no customer ID. Tiers are assigned from total 2022–2025 account revenue per the Account Policy, and net contribution is gross profit minus cost to serve.
+[![Profit by discount level, with every level above 20% below zero](assets/southwest-discount-cap.png)](https://public.tableau.com/app/profile/jake.stafford/viz/bnanflex4jakestafford/AccountPortfolioDashboard)
 
-AI Use: Claude by Anthropic was used to help with design suggestion, color profiles, and design layout for visual. 
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/jake.stafford/viz/bnanflex4jakestafford/AccountPortfolioDashboard)
 
-BNAN430 - Product Pitch in Adobe Express - Pitch to Marcus Reyes, VP of Sales at Southwest Office Solutions: approve a six-week first phase to find how to serve the 359 Inside Sales accounts profitably, a tier that lost $16,822 after service costs from 2022 to 2025 - [stafford-product-pitch.pdf](https://github.com/user-attachments/files/34978812/stafford-product-pitch.pdf) - Claude by Anthropic was used to help with charts and curate action titles - https://new.express.adobe.com/id/urn:aaid:sc:VA6C2:b188e116-aba4-4f66-83aa-4feac3c4d831?accept=true&invite=true&promoid=YXPZFV9S&mv=other - Toughest objection: "Why not just move all of Inside Sales to Self-Serve?" Slide 6 answers it: 185 of the 359 accounts already earn more than they cost ($71,381 combined), and Self-Serve accounts net only $43 each, so a blanket move would put profitable accounts at risk. Phase 1 sorts the accounts one at a time, so only the 174 that lose money change service. - Training completed: Monday, November 16th, 2026
+### Approve one early-replacement batch: 917 non-contactless cards for $7,336
 
-BNAN430 - Brand Standard Application in Tableau - Rebranded a public IMDb movie dashboard to the IMDb brand standard - built a brief for Dana Ruiz, VP of Advertising Sales - focused on the question: which two or three genres should lead next year's genre-targeted ad pitch? (https://public.tableau.com:9443/views/DataPlusMovies2000-2023_17954898646660/ExploreIMDbMovies?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-One thing I'd change: Next time, I would check the confirm the actual year range before writing any titles. The dataset is labeled 2000–2023, but its last release year is 2022. Before noticing this, all titles were labeled 2023, rather than 2022. I would also choose the dark theme before formatting anything else, because IMDb Gold fails contrast on white. AI use: Claude by Anthropic was used to help calculate the figures in the Advertising Sales brief and formatting. 
+**Client:** Bear Down Bank · **For:** Director of Card Operations · **Decision:** which cards go in this quarter's one early-replacement batch, and what it costs
 
+**Recommendation:** Replace the 917 non-contactless cards with more than three months left, at about $8 a card. Skip the 776 that expire by December 2026, because the bank reissues those automatically and $6,208 would be spent twice.
+
+**Built with:** Tableau (relationships across two source systems, date calculations, filter actions, navigation buttons), Excel
+
+[![Non-contactless cards by card type, split into the replacement batch and the cards to skip](assets/bear-down-card-batch.png)](https://public.tableau.com/app/profile/jake.stafford/viz/beardownbank-flexassignment/ExploratoryDash)
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/jake.stafford/viz/beardownbank-flexassignment/ExploratoryDash)
+
+## More Work
+
+- [Wildcat Rewards Card pilot mailing](https://public.tableau.com/app/profile/jake.stafford/viz/bnan430flexpt4-redo/ExploratoryDashboard): which Bear Down Bank customer group should get the pilot offer (Tableau parameters and FIXED LOD calculations, Excel).
+- [IMDb brand standard application](https://public.tableau.com/app/profile/jake.stafford/viz/DataPlusMovies2000-2023_17954898646660/ExploreIMDbMovies): a public movie dashboard rebuilt to the IMDb brand standard, with a brief on which genres should lead an ad pitch (Tableau).
+- [AI Fluency certificate dashboard](https://public.tableau.com/app/profile/jake.stafford/viz/aicertificate/Dashboard1): my first published Tableau workbook (Tableau).
+- [Inside Sales work sample (PDF)](adobe/inside-sales-work-sample.pdf): a one-page infographic showing that the Inside Sales tier lost $16,822 after service costs (Adobe Express). [View in Adobe Express](https://express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:151ca242-761d-56c0-8312-220b676fe01e?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+- [Product pitch deck (PDF)](adobe/stafford-product-pitch.pdf): a seven-slide pitch to a VP of Sales for a six-week first phase on Inside Sales profitability (Adobe Express with generative AI). [View in Adobe Express](https://new.express.adobe.com/id/urn:aaid:sc:VA6C2:b188e116-aba4-4f66-83aa-4feac3c4d831?accept=true&invite=true&promoid=YXPZFV9S&mv=other)
+
+## Training and Credentials
+
+- [Introduction to Power BI](power-bi/intro-to-power-bi.pdf), DataCamp (September 28, 2026)
+- [Introduction to DAX in Power BI](power-bi/dax-in-power-bi.pdf), DataCamp (October 5, 2026)
+- [Data Visualization in Power BI](power-bi/data-visualization-in-power-bi.pdf), DataCamp (October 12, 2026)
+- [My Power BI story on Tableau Public](https://public.tableau.com/app/profile/jake.stafford/viz/powerbicertificatew/PowerBIStory): what I can build with each of the three Power BI courses
+- [AI Fluency: Framework & Foundations](ai/ai-fluency-framework-foundations.pdf), Anthropic
+- Data Storytelling and Product Pitch with Generative AI, Adobe Express (November 2026): work is in the [adobe folder](adobe)
+
+## How I Use AI
+
+I use AI as a second reviewer: to critique a dashboard against the Storytelling with Data framework, re-check calculations and speed up formatting. I don't rely on it for the recommendation or the numbers: I decide which suggestions to accept, and I check every figure against the source file before publishing. Examples, including suggestions I rejected, are in the [ai folder](ai).
+
+## Course Log
+
+Dated entries from BNAN 430 Data Visualization for Business, Fall 2026.
+
+**September 14, 2026 · Advancing in Excel & Tableau, Pt. 1 (E-Commerce Profitability Analysis).** Which subcategory should go on a margin-recovery plan? If I did it again, I would start earlier; I waited until the day before and it showed.
+
+**September 21, 2026 · Advancing in Excel & Tableau, Pt. 2 (Account Profitability and Service Tiers).** Which account-policy change should Southwest fund? If I did it again, I would check the numbers before choosing the chart. I built the wrong chart first and lost time rebuilding it.
+
+**September 28, 2026 · Introduction to Power BI (DataCamp).** Completed September 28, 2026.
+
+**October 5, 2026 · Introduction to DAX in Power BI (DataCamp).** Completed October 5, 2026.
+
+**October 12, 2026 · Data Visualization in Power BI (DataCamp).** Completed October 12, 2026. My division of labor: Excel for one-off calculations, Tableau for a polished story for an outside audience, and Power BI when data refreshes regularly and several people filter it live. My gap: I have built these reports only in DataCamp and have not yet published one to the Power BI service.
+
+**October 18, 2026 · Advancing in Excel & Tableau, Pt. 3 (Card Portfolio Review).** Which cards belong in one early-replacement batch? If I did it again, I would add a card-type filter instead of one static breakdown.
+
+**October 26, 2026 · Advancing in Excel & Tableau, Pt. 4 (Wildcat Rewards Card pilot).** Which customer group should get the pilot mailing? If I did it again, I would not leave it to the due date.
+
+**November 2026 · Data Storytelling with Adobe Express.** Client: Southwest Office Solutions, for Marcus Reyes, VP of Sales. I chose a diverging bar chart of net contribution by tier over a revenue view, because the Inside Sales loss only appears once cost to serve is subtracted. AI use: Claude (Anthropic) helped with design suggestions, color and layout.
+
+**November 16, 2026 · Product Pitch with Generative AI in Adobe Express.** Toughest objection: "Why not just move all of Inside Sales to Self-Serve?" 185 of the 359 accounts already earn more than they cost, so a blanket move would put profitable accounts at risk. AI use: Claude (Anthropic) helped build the charts and action titles.
+
+**November 23, 2026 · Brand Standard Application in Tableau.** One thing I would change: confirm the data's actual year range before writing titles. The dataset is labeled 2000–2023, but its last release year is 2022. AI use: Claude (Anthropic) helped calculate the brief's figures and apply formatting.
+
+**December 2026 · Tableau and GitHub Portfolio Refinement.** Revised Pt. 1, Pt. 2 and Pt. 3 into the Featured Work above. AI use: Claude (Anthropic) critiqued each dashboard and helped rebuild the workbooks and this README; I reviewed every change and number.
