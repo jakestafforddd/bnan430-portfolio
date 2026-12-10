@@ -47,7 +47,7 @@ I'm a Business Analytics student at the University of Arizona. My work takes ope
 
 **Client:** Bear Down Bank · **For:** Director of Card Operations · **Decision:** which cards go in this quarter's one early-replacement batch, and what it costs
 
-**Recommendation:** Replace the 917 non-contactless cards with more than three months left, at about $8 a card. Skip the 776 that expire by December 2026, because the bank reissues those automatically and $6,208 would be spent twice.
+**Recommendation:** Replace the 917 non-contactless cards with more than three months left, at $8 a card. Skip the 776 that expire by December 2026, because the bank reissues those automatically and $6,208 would be spent twice.
 
 **Built with:** Tableau (relationships across two source systems, date calculations, filter actions, navigation buttons), Excel
 
